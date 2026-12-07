@@ -10,7 +10,7 @@ policies:
       - updatecli/values.d/scm.yaml
 
   - name: Update Helm charts
-    policy: ghcr.io/updatecli/policies/autodiscovery/helmfile:0.9.0@sha256:b1c91cd00086f1b952e8f53935b696f5803cf295826c7eb92c8c4c02059e0459
+    policy: ghcr.io/updatecli/policies/autodiscovery/helmfile:0.10.0@sha256:987e2ff5cffffc48f2400b000596e993eb4d68894788527af0f9210f937eb1c2
     values:
       - updatecli/values.d/scm.yaml
 
