@@ -8,7 +8,7 @@ releases:
   - name: postgresql
     namespace: udash
     chart: bitnami/postgresql
-    version: 18.12.32
+    version: 18.12.33
     secrets:
       - ../secrets.d/udash/postgresql.yaml
     wait: true
